@@ -217,6 +217,28 @@ Then open `http://localhost:3000` (or the port shown). Allow camera access. Regi
 
 ---
 
+## Pushing to GitHub (repo: `login_urban`)
+
+If the repo is not created yet:
+
+1. **Log in to GitHub CLI** (once):  
+   `gh auth login`
+
+2. **Create repo and push:**  
+   From the project root (`login-page/`):
+   ```bash
+   gh repo create login_urban --public --source=. --remote=origin --push
+   ```
+
+Or create **login_urban** on [github.com/new](https://github.com/new), then:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/login_urban.git
+git push -u origin main
+```
+
+---
+
 ## License
 
 Use as needed for your project.
